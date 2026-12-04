@@ -1,0 +1,22 @@
+# Node / frontend
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Python / backend
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Downloaded models (the backend fetches these from Hugging Face)
+saved_models/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.dbbackend/ai_siem.db
+/backend/ai_siem.db
